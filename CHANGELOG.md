@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.1](https://github.com/kellenmurphy/samlguy/compare/samlguy-v1.10.0...samlguy-v1.10.1) (2026-12-11)
+
+
+### Bug Fixes & Dependencies
+
+* **security:** send HSTS and security headers from the Worker ([#483](https://github.com/kellenmurphy/samlguy/issues/483)) ([851ef5e](https://github.com/kellenmurphy/samlguy/commit/851ef5e1e325d5f10c40822193439cb7bd490f1e))
+
 ## [1.10.0](https://github.com/kellenmurphy/samlguy/compare/samlguy-v1.9.0...samlguy-v1.10.0) (2026-11-06)
 
 
