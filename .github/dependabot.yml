@@ -33,6 +33,13 @@ updates:
       cooldown:
           default-days: 5
           semver-major-days: 14
+      # adapter-cloudflare 9.0.0 removed Cloudflare Pages support, and samlguy.com
+      # deploys to Pages. Hold it on 8.x until the site moves to Workers. Version
+      # updates only: a security advisory against 8.x is still raised.
+      ignore:
+          - dependency-name: '@sveltejs/adapter-cloudflare'
+            update-types:
+                - 'version-update:semver-major'
       commit-message:
           prefix: 'chore'
           include: 'scope'
